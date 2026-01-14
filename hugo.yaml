@@ -1,6 +1,6 @@
-baseURL: "https://slcchospitality.co.uk/"
+baseURL: "https://realforesight.co.uk/"
 languageCode: "en-gb"
-title: "SLCC"
+title: "Real Fore Sight"
 disableKinds: ["taxonomy", "term"]
 enableRobotsTXT: true
 

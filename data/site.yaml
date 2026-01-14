@@ -1,13 +1,13 @@
 # data/site.yaml
 
 brand:
-  name: "SLCC"
+  name: "Real Fore Sight"
   logo: "/images/logo.png"
 
 contact:
   page_title: "Ignite Excellence in Your Properties – Join the Future of Management!"
   section_title: "Ignite Excellence in Your Properties – Join the Future of Management!"
-  left_title: "Contact us at info@slcchospitality.co.uk."
+  left_title: "Contact us at info@realforesight.co.uk."
   email: "info@slcchospitality.co.uk"
 
 announcement:

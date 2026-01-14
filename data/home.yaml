@@ -8,36 +8,36 @@ slider:
   interval_ms: 4000
 
 banner:
-  title: "SLCC Hospitality – Redefining Property & Hospitality Management"
-  lead: "SLCC Hospitality delivers flexible letting, professional property management, and design-led space optimisation. By combining hospitality standards with data-driven strategies, we help property owners maximise returns while enjoying a truly hassle-free experience."
+  title: "Real Fore Sight – Revolutionised Property Management"
+  lead: "Your property, our priority. Real Fore Sight combines market insight, rigorous tenant selection, and end-to-end operations to turn letting into consistent profit. From marketing and viewings to compliance, maintenance, and ongoing care, we act as your long-term partner in property performance."
   image: /images/hero2.png
 
 about_us:
-  title: "About SLCC Hospitality"
+  title: "About Real Fore Sight"
   image: "/images/about_us.jpg"
   paragraphs:
-    - "SLCC Hospitality is a specialist property and hospitality management company focused on unlocking the full commercial potential of residential and mixed-use properties. We provide end-to-end solutions across short-term, mid-term, and long-term lettings, ensuring strong financial performance while maintaining exceptional guest and tenant experiences."
-    - "More than a management service, SLCC Hospitality is a team of experienced professionals who tailor strategies to each property owner’s goals. By integrating market insight, operational expertise, and modern technology, we deliver a personalised, transparent, and results-driven approach to property ownership."
+    - "Real Fore Sight is a dedicated property letting and management company built around a simple principle: a well-managed property is a productive asset. We work with landlords and investors who understand that sustainable rental income is not accidental, but the result of informed decisions, disciplined processes, and consistent oversight."
+    - "An unoccupied property is more than lost income—it is an underutilised asset exposed to unnecessary risk. We continually educate our clients that a management agent should not be viewed as an administrative cost, but as a long-term partner in the business of property letting. Our role is to bridge the gap between ownership and performance."
+    - "While capital appreciation may accrue passively over time, cash flow is actively cultivated. Real Fore Sight focuses on tenant quality, tenancy longevity, and proactive maintenance to stabilise income streams and protect asset value. Through structured marketing, rigorous screening, and responsive management, we help properties perform reliably in real-world market conditions."
 
 clients:
-  title: "Our Clients"
+  title: "Our Collaborators"
   paragraphs:
-    - "SLCC Hospitality works with a diverse portfolio of property owners, investors, and developers seeking reliable, high-quality management solutions. Our clients value long-term performance, asset protection, and the confidence that their properties are managed to hospitality-grade standards."
-    - "From individual landlords to multi-property investors, we support a wide range of ownership models. Our flexible letting strategies and professional management systems are designed to adapt to changing market conditions while consistently maximising returns."
-    - "We prioritise long-term partnerships built on trust, clear communication, and measurable results. By understanding each client’s objectives, we deliver tailored solutions that align operational efficiency with commercial success."
-    - "Whether you own a single property or a growing portfolio, SLCC Hospitality is committed to helping you elevate your assets and achieve sustainable rental performance."
+    - "Real Fore Sight collaborates with leading UK property portals and industry platforms to ensure strong market visibility and efficient tenant sourcing. By leveraging trusted channels such as PrimeLocation, Rightmove, Zoopla, and OnTheMarket, we position properties effectively within competitive local markets."
+    - "However, exposure alone does not create value. Our collaborations support a broader strategy that combines reach with discernment. We prioritise tenant suitability, long-term occupancy, and responsible property use, ensuring that increased visibility translates into stable and sustainable lettings."
+    - "These partnerships allow us to streamline the letting process while maintaining high standards of compliance, communication, and operational control. The result is a balanced approach that benefits landlords, tenants, and the long-term condition of the property alike."
 
 recommended:
-  title: "Our Services"
+  title: "What We Do"
   cards:
     - image: "/images/letting.jpg"
-      title: "Flexible Letting & Revenue Optimisation"
-      text: "Short-term, mid-term, and long-term rental solutions supported by dynamic pricing strategies and end-to-end operational management to maximise income and flexibility."
+      title: "Letting & Tenant Placement"
+      text: "High-quality marketing, viewings coordination, and tenant screening focused on long tenancies and careful property use—aligned with long-term stakeholder interests."
 
     - image: "/images/management.jpg"
-      title: "Professional Property & Hospitality Management"
-      text: "Comprehensive management covering bookings, guest and tenant screening, 24-hour check-in, housekeeping, maintenance, and quality control for stress-free ownership."
+      title: "Full Property Management"
+      text: "End-to-end management that protects your asset and reduces risk: compliance support, maintenance coordination, inspections, renewals, and responsive communication."
 
-    - image: "/images/design.jpg"
-      title: "Design, Build & Space Optimisation"
-      text: "Bespoke interior design and building services focused on enhancing usability, guest experience, and long-term asset value through design-led improvements."
+    - image: "/images/protection.jpg"
+      title: "Asset Care & Risk Reduction"
+      text: "Vacant properties are more vulnerable to incidents such as flooding and fire. We prioritise safe occupancy, proactive checks, and timely intervention to preserve asset value."
